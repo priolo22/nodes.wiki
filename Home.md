@@ -27,3 +27,5 @@ In questo caso il **Node** manda un **Action** ai **Nodi** collegati per tentare
 ###Action
 - vengono trasportate da un **Node** all'altro
 - tramite i **Pipe**
+- quando arrivano in un **Node** vengono eseguite e aggiornano gli **Object**
+
