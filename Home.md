@@ -15,4 +15,15 @@ In questa maniera se si modifica un **Object** tutti i **Node** collegati aggior
 - Sono oggetti POCO
 - Vengono "aggiornati" dal **Node** a cui appartengono  
 - Grazie allo scambio di **Action** gli **Object** dovrebbero sincronizzare le loro proprietà  
-- Un **Object** puo' NON implementare un metodo. In questo caso il nodo manda un action ai nodi collegati per tentare di eseguire il metodo
+- Un **Object** puo' NON implementare un metodo. 
+In questo caso il **Node** manda un **Action** ai **Nodi** collegati per tentare di eseguire il metodo
+
+###Pipe
+- sono di tipo **Out** o **In**
+- si collegano ad un **Node**
+- permettono di inviare o ricevere le **Action**
+- si occupano sia della "serializzazzione" delle **Action** che del trasporto (http, sochet, locale ...)
+
+###Action
+- vengono trasportate da un **Node** all'altro
+- tramite i **Pipe**
